@@ -23,7 +23,7 @@ A comprehensive **Password Strength Analyzer & Generator** written in Python. An
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/password-security-tool.git
+git clone https://github.com/Amir-Arks/password-security-tool
 cd password-security-tool
 ```
 
